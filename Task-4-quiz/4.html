@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>QuizMaster | Online Quiz</title>
+
+    <link
+        rel="stylesheet"
+        href="4.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                QuizMaster 🧠
+            </div>
+
+            <a
+                href="../task-02-portfolio/index.html"
+                class="portfolio-link"
+            >
+                Portfolio
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Main -->
+
+    <main>
+
+        <!-- Start Screen -->
+
+        <section
+            id="startScreen"
+            class="screen"
+        >
+
+            <div class="start-card">
+
+                <div class="quiz-icon">
+                    🧠
+                </div>
+
+                <p class="small-title">
+                    TEST YOUR KNOWLEDGE
+                </p>
+
+                <h1>
+                    Web Development Quiz
+                </h1>
+
+                <p>
+                    Test your knowledge of HTML, CSS,
+                    JavaScript and web development.
+                </p>
+
+
+                <div class="quiz-info">
+
+                    <div>
+                        <strong>10</strong>
+                        <span>Questions</span>
+                    </div>
+
+                    <div>
+                        <strong>10</strong>
+                        <span>Minutes</span>
+                    </div>
+
+                    <div>
+                        <strong>1</strong>
+                        <span>Attempt</span>
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="start-btn"
+                    onclick="startQuiz()"
+                >
+                    Start Quiz →
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Quiz Screen -->
+
+        <section
+            id="quizScreen"
+            class="quiz-screen hidden"
+        >
+
+            <div class="quiz-container">
+
+
+                <!-- Top Bar -->
+
+                <div class="quiz-top">
+
+                    <div>
+
+                        <p class="question-label">
+                            QUESTION
+                        </p>
+
+                        <h3 id="questionNumber">
+                            1 / 10
+                        </h3>
+
+                    </div>
+
+
+                    <div class="timer">
+
+                        <span>⏱️</span>
+
+                        <span id="timer">
+                            10:00
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Progress -->
+
+                <div class="progress-bar">
+
+                    <div
+                        id="progress"
+                        class="progress"
+                    ></div>
+
+                </div>
+
+
+                <!-- Question -->
+
+                <div class="question-card">
+
+                    <h2 id="question">
+                        Question will appear here
+                    </h2>
+
+
+                    <div
+                        id="options"
+                        class="options"
+                    >
+                    </div>
+
+                </div>
+
+
+                <!-- Navigation -->
+
+                <div class="quiz-navigation">
+
+                    <p id="answerStatus">
+                        Select an answer
+                    </p>
+
+                    <button
+                        id="nextBtn"
+                        class="next-btn"
+                        onclick="nextQuestion()"
+                        disabled
+                    >
+                        Next Question →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Result Screen -->
+
+        <section
+            id="resultScreen"
+            class="screen hidden"
+        >
+
+            <div class="result-card">
+
+                <div class="result-icon">
+                    🎉
+                </div>
+
+                <p class="small-title">
+                    QUIZ COMPLETED
+                </p>
+
+                <h1>
+                    Your Result
+                </h1>
+
+
+                <div class="score-circle">
+
+                    <span id="score">
+                        0
+                    </span>
+
+                    <small>
+                        / 10
+                    </small>
+
+                </div>
+
+
+                <h2 id="resultMessage">
+                    Good Job!
+                </h2>
+
+                <p id="percentage">
+                    You scored 0%
+                </p>
+
+
+                <div class="result-details">
+
+                    <div>
+
+                        <strong id="correctAnswers">
+                            0
+                        </strong>
+
+                        <span>
+                            Correct
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <strong id="wrongAnswers">
+                            0
+                        </strong>
+
+                        <span>
+                            Wrong
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="start-btn"
+                    onclick="restartQuiz()"
+                >
+                    Try Again ↻
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 QuizMaster. Built with HTML, CSS & JavaScript.
+        </p>
+
+    </footer>
+
+
+    <script src="4.js"></script>
+
+</body>
+
+</html>
